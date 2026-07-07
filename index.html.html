@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Relatório Google Ads — 29/06 a 06/07/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&family=Sora:wght@700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0B0F1A;--sf:#111827;--s2:#1A2235;--bd:#1E2D45;--blue:#3B82F6;--green:#10B981;--yellow:#F59E0B;--red:#EF4444;--purple:#8B5CF6;--text:#E8EDF5;--t2:#8B99B5;--t3:#4A5878;--ftm:#3B82F6;--eesap:#10B981;--cn:#F59E0B;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text)}
+.hdr{background:linear-gradient(135deg,#0B1629,#0D1F3C 60%,#0A1525);border-bottom:1px solid var(--bd);padding:32px 48px}
+.hdr-in{max-width:1280px;margin:0 auto;display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.bico{width:42px;height:42px;background:var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.brand h1{font-family:'Sora',sans-serif;font-size:21px;font-weight:800;color:#fff}
+.brand p{font-size:12px;color:var(--t2);margin-top:2px}
+.meta{text-align:right}
+.pill{font-family:'DM Mono',monospace;font-size:11px;color:var(--blue);background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.2);padding:5px 12px;border-radius:6px;display:inline-block;margin-bottom:5px}
+.meta p{font-size:11px;color:var(--t3)}
+.wrap{max-width:1280px;margin:0 auto;padding:36px 48px}
+.sec{margin-bottom:48px}
+.sh{display:flex;align-items:center;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.dot{width:11px;height:11px;border-radius:50%;flex-shrink:0}
+.sh h2{font-family:'Sora',sans-serif;font-size:17px;font-weight:800;color:#fff}
+.aid{font-family:'DM Mono',monospace;font-size:10px;color:var(--t3);background:var(--s2);padding:2px 7px;border-radius:4px}
+.divider{border:none;border-top:1px solid var(--bd);margin:40px 0}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--t3);border-top:1px solid var(--bd)}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:22px}
+.kpi{background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:14px 13px}
+.kpi .lb{font-size:10px;color:var(--t2);text-transform:uppercase;letter-spacing:.7px;font-weight:700;margin-bottom:5px}
+.kpi .vl{font-family:'Sora',sans-serif;font-size:21px;font-weight:800;color:#fff;line-height:1;margin-bottom:3px}
+.kpi .dl{font-size:10px;font-weight:700}
+.kpi .sb{font-size:10px;color:var(--t3);margin-top:1px}
+.kpi.hi{border-color:rgba(59,130,246,.35);background:rgba(59,130,246,.05)}
+.kpi.gd .vl{color:var(--green)} .kpi.gd{border-color:rgba(16,185,129,.3);background:rgba(16,185,129,.05)}
+.kpi.wn .vl{color:var(--yellow)} .kpi.wn{border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.05)}
+.kpi.bd .vl{color:var(--red)} .kpi.bd{border-color:rgba(239,68,68,.3);background:rgba(239,68,68,.05)}
+.kpi.pu .vl{color:var(--purple)} .kpi.pu{border-color:rgba(139,92,246,.3);background:rgba(139,92,246,.05)}
+.ug{color:#34D399} .ub{color:#FCA5A5} .dg{color:#34D399} .db{color:#FCA5A5} .neu{color:var(--t3)} .nw{color:#C4B5FD;font-size:10px}
+.tw{background:var(--sf);border:1px solid var(--bd);border-radius:11px;overflow:hidden;margin-bottom:18px}
+.tl{padding:12px 18px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;border-bottom:1px solid var(--bd)}
+.tl.g{color:var(--green)} .tl.r{color:var(--red)} .tl.b{color:var(--blue)} .tl.y{color:var(--yellow)} .tl.w{color:var(--t2)} .tl.pu{color:var(--purple)}
+table{width:100%;border-collapse:collapse}
+th{padding:8px 13px;font-size:10px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.5px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap}
+td{padding:10px 13px;font-size:12px;color:var(--text);border-bottom:1px solid rgba(30,45,69,.45)}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.015)}
+.n{font-family:'DM Mono',monospace;font-size:11px;text-align:right;white-space:nowrap}
+th.n{text-align:right}
+.Δ{font-family:'DM Mono',monospace;font-size:10px;text-align:right;white-space:nowrap}
+.bdg{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px;white-space:nowrap}
+.bdg.g{background:rgba(16,185,129,.15);color:#34D399}
+.bdg.b{background:rgba(239,68,68,.15);color:#FCA5A5}
+.bdg.w{background:rgba(245,158,11,.15);color:#FCD34D}
+.bdg.ok{background:rgba(59,130,246,.15);color:#60A5FA}
+.bdg.pu{background:rgba(139,92,246,.15);color:#C4B5FD}
+.ins{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.ic{background:var(--sf);border:1px solid var(--bd);border-radius:9px;padding:14px 16px}
+.ic .tp{font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px}
+.ic .tp.pos{color:var(--green)} .ic .tp.neg{color:var(--red)} .ic .tp.warn{color:var(--yellow)} .ic .tp.tip{color:var(--blue)} .ic .tp.new{color:var(--purple)}
+.ic p{font-size:12px;color:var(--t2);line-height:1.6}
+.ic strong{color:var(--text)}
+.ov{background:var(--sf);border:1px solid var(--bd);border-radius:13px;padding:24px;margin-bottom:38px}
+.ov h2{font-family:'Sora',sans-serif;font-size:15px;font-weight:800;color:#fff;margin-bottom:18px;display:flex;align-items:center;gap:8px}
+.notice{border-radius:10px;padding:14px 16px;margin-bottom:20px;font-size:12px;line-height:1.7}
+.notice.info{background:rgba(139,92,246,.06);border:1px solid rgba(139,92,246,.25);color:var(--t2)}
+.notice.warn{background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.25);color:var(--t2)}
+.notice.good{background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.25);color:var(--t2)}
+.notice strong{color:var(--text)}
+.budget-box{background:var(--s2);border-radius:8px;padding:12px 16px;margin-bottom:12px;border-left:3px solid var(--bd)}
+.budget-box.crit{border-left-color:var(--red)}
+.budget-box.warn{border-left-color:var(--yellow)}
+.budget-box.good{border-left-color:var(--green)}
+@media(max-width:900px){.wrap{padding:20px 16px}.hdr{padding:20px 16px}.kpis{grid-template-columns:repeat(3,1fr)}.ins{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <div class="hdr-in">
+    <div class="brand">
+      <div class="bico"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#fff" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
+      <div><h1>Relatório Google Ads</h1><p>Grupo Educacional Três Marias · Gestor: Renato</p></div>
+    </div>
+    <div class="meta">
+      <div class="pill">⏱ 29/06/2026 — 06/07/2026 (8 dias)</div>
+      <p>Comparativo: semana anterior 21/06 – 28/06 · Dados via exportação Google Ads</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- OVERVIEW -->
+<div class="ov">
+  <h2><svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="var(--blue)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h8"/></svg> Visão Consolidada — Grupo Três Marias</h2>
+  <div class="kpis" style="grid-template-columns:repeat(5,1fr);margin-bottom:20px">
+    <div class="kpi hi"><div class="lb">Total Investido</div><div class="vl">R$7.395</div><div class="dl ub">↑ vs período ant. <span class="neu">nova PMax inclusa</span></div><div class="sb">FTM R$6.724 · EESAP R$640 · FTM-CN R$30</div></div>
+    <div class="kpi gd"><div class="lb">Conversões</div><div class="vl">441,9</div><div class="dl ug">↑ FTM +58,5 vs ant.</div><div class="sb">FTM 397,9 · EESAP 44,0 · FTM-CN 0</div></div>
+    <div class="kpi gd"><div class="lb">CPA FTM</div><div class="vl">R$16,90</div><div class="dl ug">↓ vs R$14,67 ant.</div><div class="sb">PMax nova puxou custo</div></div>
+    <div class="kpi gd"><div class="lb">CPA EESAP</div><div class="vl">R$14,56</div><div class="dl dg">↓ -4,1% vs R$15,18</div></div>
+    <div class="kpi bd"><div class="lb">FTM-CN</div><div class="vl">R$30,49</div><div class="dl db">↓ -78,9% spend</div><div class="sb">0 conversões · volume limitado</div></div>
+  </div>
+  <div class="notice info">
+    <strong>⚡ Grande novidade do período:</strong> A campanha <strong>[FTM] Leads PMax [Geral]</strong> entrou em veiculação com orçamento de R$200/dia, gerando R$1.034 de gasto e 58,1 conversões (CPA R$17,79) em sua primeira semana. É a segunda maior campanha da conta FTM em volume de conversões, atrás apenas de João Pessoa EAD (84 conv). Merece análise detalhada abaixo.
+  </div>
+  <div class="tw" style="margin-bottom:0">
+    <table>
+      <thead><tr><th>Conta</th><th class="n">Gasto</th><th class="Δ">Δ vs ant.</th><th class="n">Conv.</th><th class="Δ">Δ</th><th class="n">CPA</th><th class="Δ">Δ</th><th class="n">Orç. diário</th><th>Status geral</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="dot" style="background:var(--ftm);display:inline-block;margin-right:6px"></span><strong>FTM</strong> <span style="font-size:10px;color:var(--t3)">467-796-6498</span></td>
+          <td class="n">R$6.724,43</td><td class="Δ ub">↑ +24,3%</td>
+          <td class="n">397,9</td><td class="Δ ug">↑ +7,8%</td>
+          <td class="n">R$16,90</td><td class="Δ ub">↑ +15,2%</td>
+          <td class="n">R$926/d</td>
+          <td><span class="bdg w">9 de 14 limitadas</span></td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:var(--eesap);display:inline-block;margin-right:6px"></span><strong>EESAP</strong> <span style="font-size:10px;color:var(--t3)">795-523-6744</span></td>
+          <td class="n">R$640,55</td><td class="Δ dg">↓ -0,0%</td>
+          <td class="n">44,0</td><td class="Δ ug">↑ +17,6%</td>
+          <td class="n">R$14,56</td><td class="Δ dg">↓ -4,1%</td>
+          <td class="n">R$83/d</td>
+          <td><span class="bdg w">Pós limitada</span></td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:var(--cn);display:inline-block;margin-right:6px"></span><strong>FTM-CN</strong> <span style="font-size:10px;color:var(--t3)">469-410-1444</span></td>
+          <td class="n">R$30,49</td><td class="Δ dg">↓ -78,9%</td>
+          <td class="n">0,0</td><td class="Δ db">— </td>
+          <td class="n" style="color:var(--red)">R$∞</td><td class="Δ db">—</td>
+          <td class="n">R$30/d</td>
+          <td><span class="bdg b">Volume limitado</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ═══ FTM ═══ -->
+<div class="sec">
+  <div class="sh"><span class="dot" style="background:var(--ftm)"></span><h2>Faculdade Três Marias — FTM</h2><span class="aid">467-796-6498</span></div>
+
+  <div class="kpis">
+    <div class="kpi hi"><div class="lb">Gasto Total</div><div class="vl" style="font-size:18px">R$6.724</div><div class="dl ub">↑ +24,3%</div><div class="sb">14 campanhas ativas</div></div>
+    <div class="kpi"><div class="lb">Orç. Diário</div><div class="vl">R$926</div><div class="dl ub">+R$200 PMax nova</div><div class="sb">~R$27.780/mês</div></div>
+    <div class="kpi wn"><div class="lb">Camp. Limitadas</div><div class="vl">9/14</div><div class="dl ub">64% limitadas</div><div class="sb">orçamento insuficiente</div></div>
+    <div class="kpi gd"><div class="lb">Conversões</div><div class="vl">397,9</div><div class="dl ug">↑ +7,8%</div></div>
+    <div class="kpi gd"><div class="lb">CPA Médio</div><div class="vl">R$16,90</div><div class="dl ub">↑ +15,2%</div><div class="sb">PMax eleva a média</div></div>
+    <div class="kpi"><div class="lb">Institucional CPA</div><div class="vl">R$3,76</div><div class="dl dg">↓ -36,8%</div><div class="sb">94,5 conv — melhor da conta</div></div>
+  </div>
+
+  <div class="tw">
+    <div class="tl w">Campanhas FTM — 29/06 a 06/07 vs semana anterior</div>
+    <table>
+      <thead><tr><th>Campanha</th><th class="n">Orç./dia</th><th class="n">Gasto</th><th class="Δ">Δ</th><th class="n">Conv.</th><th class="Δ">Δ</th><th class="n">CPA</th><th class="Δ">Δ</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(59,130,246,0.04)">
+          <td><strong>João Pessoa</strong> EAD <span class="bdg ok" style="margin-left:4px">Maior volume</span></td>
+          <td class="n">R$180/d</td><td class="n">R$1.448,69</td><td class="Δ ug">↑ +3,2%</td>
+          <td class="n">84,0</td><td class="Δ ug">↑ +4,8%</td>
+          <td class="n" style="color:var(--yellow)">R$17,25</td><td class="Δ dg">↓ -1,6%</td>
+          <td><span class="bdg ok">Estável</span></td>
+        </tr>
+        <tr style="background:rgba(139,92,246,0.04)">
+          <td><strong>PMax Geral</strong> <span class="bdg pu" style="margin-left:4px">Nova — 1ª semana</span></td>
+          <td class="n">R$200/d</td><td class="n">R$1.034,19</td><td class="Δ nw">Nova</td>
+          <td class="n">58,1</td><td class="Δ nw">Nova</td>
+          <td class="n" style="color:var(--yellow)">R$17,79</td><td class="Δ nw">—</td>
+          <td><span class="bdg pu">Aprendendo</span></td>
+        </tr>
+        <tr style="background:rgba(16,185,129,0.04)">
+          <td><strong>Natal (RN)</strong> EAD <span class="bdg g" style="margin-left:4px">★ Melhor geo</span></td>
+          <td class="n">R$80/d</td><td class="n">R$557,18</td><td class="Δ db">↓ -10,6%</td>
+          <td class="n">50,0</td><td class="Δ db">↓ -38,1%</td>
+          <td class="n" style="color:var(--green)">R$11,14</td><td class="Δ ug">↑ +41,8%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Institucional</strong></td>
+          <td class="n">R$60/d</td><td class="n">R$355,22</td><td class="Δ ug">↑ +21,5%</td>
+          <td class="n">94,5</td><td class="Δ ug">↑ +92,4%</td>
+          <td class="n" style="color:var(--green)">R$3,76</td><td class="Δ dg">↓ -36,8%</td>
+          <td><span class="bdg g">Livre</span></td>
+        </tr>
+        <tr>
+          <td><strong>Grad. Presencial</strong> JP</td>
+          <td class="n">R$40/d</td><td class="n">R$349,50</td><td class="Δ ug">↑ +94,4%</td>
+          <td class="n">29,0</td><td class="Δ ug">↑ +32,0%</td>
+          <td class="n" style="color:var(--green)">R$12,07</td><td class="Δ ub">↑ +47,7%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Nutrição</strong> Top Cidades</td>
+          <td class="n">R$40/d</td><td class="n">R$364,69</td><td class="Δ ug">↑ +19,5%</td>
+          <td class="n">14,0</td><td class="Δ db">↓ -6,7%</td>
+          <td class="n" style="color:var(--yellow)">R$26,05</td><td class="Δ ub">↑ +25,8%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Santa Rita</strong> EAD</td>
+          <td class="n">R$50/d</td><td class="n">R$402,76</td><td class="Δ ug">↑ +9,0%</td>
+          <td class="n">17,1</td><td class="Δ ug">↑ +20,4%</td>
+          <td class="n" style="color:var(--yellow)">R$23,53</td><td class="Δ db">↓ -9,6%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Guarabira</strong> EAD</td>
+          <td class="n">R$50/d</td><td class="n">R$400,36</td><td class="Δ ug">↑ +1,2%</td>
+          <td class="n">16,9</td><td class="Δ db">↓ -51,0%</td>
+          <td class="n" style="color:var(--yellow)">R$23,64</td><td class="Δ ub">↑ +106,3%</td>
+          <td><span class="bdg ok">Livre</span></td>
+        </tr>
+        <tr>
+          <td><strong>Pedagogia</strong> Top Cidades</td>
+          <td class="n">R$40/d</td><td class="n">R$317,79</td><td class="Δ ug">↑ +5,5%</td>
+          <td class="n">7,0</td><td class="Δ ug">↑ +5,4%</td>
+          <td class="n" style="color:var(--yellow)">R$45,47</td><td class="Δ ub">↑ +5,1%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Camaragibe (PE)</strong> EAD</td>
+          <td class="n">R$50/d</td><td class="n">R$361,08</td><td class="Δ db">↓ -14,2%</td>
+          <td class="n">9,6</td><td class="Δ db">↓ -65,8%</td>
+          <td class="n" style="color:var(--red)">R$37,54</td><td class="Δ ub">↑ +149,9%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Biomedicina</strong> Top Cidades</td>
+          <td class="n">R$40/d</td><td class="n">R$344,96</td><td class="Δ ug">↑ +10,8%</td>
+          <td class="n">6,0</td><td class="Δ db">↓ -14,3%</td>
+          <td class="n" style="color:var(--red)">R$57,49</td><td class="Δ ub">↑ +24,1%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Geração de Demanda</strong> (Display)</td>
+          <td class="n">R$26/d</td><td class="n">R$205,59</td><td class="Δ ug">↑ +7,0%</td>
+          <td class="n">5,8</td><td class="Δ db">↓ -28,4%</td>
+          <td class="n" style="color:var(--yellow)">R$35,32</td><td class="Δ ub">↑ +48,2%</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+        <tr>
+          <td><strong>Currais Novos</strong> EAD</td>
+          <td class="n">R$30/d</td><td class="n">R$259,08</td><td class="Δ ug">↑ +15,5%</td>
+          <td class="n">5,8</td><td class="Δ nw">Recuperou</td>
+          <td class="n" style="color:var(--yellow)">R$44,41</td><td class="Δ dg">↓ -40,6%</td>
+          <td><span class="bdg ok">Livre</span></td>
+        </tr>
+        <tr style="background:rgba(239,68,68,0.04)">
+          <td style="color:var(--red)"><strong>Ciências Contábeis</strong> Top Cidades <span class="bdg b" style="margin-left:4px">0 conv</span></td>
+          <td class="n">R$40/d</td><td class="n">R$323,34</td><td class="Δ dg">↓ -4,9%</td>
+          <td class="n" style="color:var(--red)">0,0</td><td class="Δ db">↓ -100%</td>
+          <td class="n" style="color:var(--red)">R$∞</td><td class="Δ db">—</td>
+          <td><span class="bdg w">Limitada</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- PMax analysis -->
+  <div class="notice info" style="margin-bottom:18px">
+    <strong>⚡ PMax Geral — análise da primeira semana:</strong> R$1.034 investidos, 58,1 conversões, CPA de R$17,79. Os principais termos que geraram conversões: <em>uninassau joão pessoa</em> (concorrente, 2 conv), <em>estácio joão pessoa</em> (concorrente, 2 conv), <em>tres marias aluno</em> (brand, 2 conv), <em>curso de farmácia</em> (2,5 conv). A PMax está capturando termos de concorrentes e brand — mistura esperada na fase de aprendizado. CPA aceitável para primeira semana; monitorar evolução com pelo menos mais 2–3 semanas antes de qualquer ajuste.
+  </div>
+
+  <!-- FTM Keywords -->
+  <div class="tw">
+    <div class="tl g">✓ Top Keywords FTM — melhores conversores do período</div>
+    <table>
+      <thead><tr><th>Palavra-chave</th><th>Corresp.</th><th>Campanha</th><th class="n">Conv.</th><th class="n">CPA</th><th class="n">Gasto</th><th>Ação</th></tr></thead>
+      <tbody>
+        <tr><td><strong>faculdade três marias</strong></td><td>Ampla</td><td>Institucional</td><td class="n">27,3</td><td class="n" style="color:var(--green)">R$3,12</td><td class="n">R$85,20</td><td><span class="bdg g">Escalar</span></td></tr>
+        <tr><td><strong>"faculdade tres marias"</strong></td><td>Frase</td><td>Institucional</td><td class="n">21,5</td><td class="n" style="color:var(--green)">R$4,13</td><td class="n">R$88,82</td><td><span class="bdg g">Manter</span></td></tr>
+        <tr><td><strong>tres marias</strong></td><td>Ampla</td><td>Institucional</td><td class="n">16,4</td><td class="n" style="color:var(--green)">R$3,87</td><td class="n">R$63,59</td><td><span class="bdg g">Manter</span></td></tr>
+        <tr><td><strong>"Curso de Estética e Cosmética"</strong></td><td>Frase</td><td>Natal EAD</td><td class="n">15,0</td><td class="n" style="color:var(--green)">R$11,31</td><td class="n">R$169,63</td><td><span class="bdg g">Replicar outras geo</span></td></tr>
+        <tr><td><strong>"faculdade 3 marias"</strong></td><td>Frase</td><td>Institucional</td><td class="n">12,0</td><td class="n" style="color:var(--green)">R$3,29</td><td class="n">R$39,43</td><td><span class="bdg g">Manter</span></td></tr>
+        <tr><td><strong>faculdade de pedagogia</strong></td><td>Ampla</td><td>João Pessoa EAD</td><td class="n">8,0</td><td class="n" style="color:var(--green)">R$10,26</td><td class="n">R$82,06</td><td><span class="bdg g">Manter</span></td></tr>
+        <tr><td><strong>faculdade de serviço social ead</strong></td><td>Ampla</td><td>João Pessoa EAD</td><td class="n">8,0</td><td class="n" style="color:var(--green)">R$13,31</td><td class="n">R$106,50</td><td><span class="bdg g">Manter</span></td></tr>
+        <tr><td><strong>"Gestão de Recursos Humanos"</strong></td><td>Frase</td><td>João Pessoa EAD</td><td class="n">6,2</td><td class="n" style="color:var(--green)">R$12,41</td><td class="n">R$77,19</td><td><span class="bdg g">Manter</span></td></tr>
+        <tr><td><strong>Curso de Gastronomia</strong></td><td>Ampla</td><td>João Pessoa EAD</td><td class="n">5,9</td><td class="n" style="color:var(--green)">R$16,01</td><td class="n">R$94,64</td><td><span class="bdg ok">Monitorar</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tw">
+    <div class="tl r">✗ Keywords sem conversão com gasto elevado — pausar</div>
+    <table>
+      <thead><tr><th>Palavra-chave</th><th>Corresp.</th><th>Campanha</th><th class="n">Gasto</th><th class="n">Cliques</th><th>Ação</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(239,68,68,0.04)"><td><strong>Ciências Contábeis</strong> — toda a campanha</td><td>—</td><td>Ciências Contábeis</td><td class="n" style="color:var(--red)">R$323,34</td><td class="n">1.120</td><td><span class="bdg b">Revisar urgente — R$323 sem 1 conv</span></td></tr>
+        <tr><td><strong>"Curso EAD de Recursos Humanos"</strong></td><td>Frase</td><td>João Pessoa EAD</td><td class="n">R$55,34</td><td class="n">320</td><td><span class="bdg b">Pausar — 0 conv</span></td></tr>
+        <tr><td><strong>biomedicina a distancia</strong></td><td>Ampla</td><td>Biomedicina</td><td class="n">R$51,01</td><td class="n">90</td><td><span class="bdg b">Pausar — trocar por "biomedicina ead"</span></td></tr>
+        <tr><td><strong>pedagogia a distância</strong></td><td>Ampla</td><td>Pedagogia</td><td class="n">R$41,49</td><td class="n">110</td><td><span class="bdg b">Pausar — 0 conv, variação ruim</span></td></tr>
+        <tr><td><strong>faculdade ciências contábeis ead</strong></td><td>Ampla</td><td>Ciências Contábeis</td><td class="n">R$40,47</td><td class="n">70</td><td><span class="bdg b">Pausar — campanha toda em colapso</span></td></tr>
+        <tr><td><strong>"gestao comercial"</strong></td><td>Frase</td><td>João Pessoa EAD</td><td class="n">R$31,25</td><td class="n">50</td><td><span class="bdg w">Pausar ou limitar</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ins">
+    <div class="ic"><div class="tp neg">✗ Ciências Contábeis — colapso total</div><p>Campanha gastou R$323,34 com <strong>zero conversões</strong> no período. Toda a campanha precisa de revisão antes do próximo ciclo: verificar se a LP está respondendo, se os anúncios foram aprovados e se as keywords não estão capturando tráfego irrelevante. Considerar pausar até resolver.</p></div>
+    <div class="ic"><div class="tp neg">✗ Guarabira — conversões colapsaram</div><p>Gasto estável (↑1,2%) mas conversões caíram -51% e CPA dobrou para R$23,64. Queda brusca sem mudança de orçamento sugere mudança na qualidade do tráfego ou aumento de concorrência local. Verificar adgroups e termos de pesquisa desta campanha.</p></div>
+    <div class="ic"><div class="tp pos">✓ Institucional disparou</div><p>+92% conversões (94,5 conv) com CPA caindo para R$3,76. Continua sendo a campanha mais eficiente da conta. O aumento de gasto (+21,5%) foi bem aproveitado — o algoritmo encontrou volume adicional com qualidade mantida.</p></div>
+    <div class="ic"><div class="tp pos">✓ Grad. Presencial surpreende</div><p>Gasto quase dobrou (+94,4%) com 29 conversões a R$12,07. Destaque para keywords "faculdade em joão pessoa" e "cursos presenciais joão pessoa" convertendo a menos de R$10. A campanha presencial está capturando intenção de matrícula com boa eficiência.</p></div>
+    <div class="ic"><div class="tp warn">⚠ Camaragibe — terceira semana de piora</div><p>Conversões caíram mais -65,8% com CPA chegando a R$37,54 (+150%). Com R$361 gastos em apenas 9,6 conversões, é o pior custo-benefício entre as campanhas geográficas. Reduzir orçamento e revisar adgroups antes do próximo ciclo.</p></div>
+    <div class="ic"><div class="tp warn">⚠ Natal: conversões caíram mas CPA mantido</div><p>-38,1% nas conversões mas CPA de R$11,14 continua sendo o melhor entre as geos. O budget limitado pode estar restringindo o volume. Natal tem o melhor histórico de eficiência — aumentar orçamento de R$80 para R$100-120/d pode recuperar volume sem sacrificar CPA.</p></div>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ─── ANÁLISE DE ORÇAMENTO FTM ─── -->
+<div class="sec">
+  <div class="sh"><h2>💰 Análise de Orçamento — FTM (467-796-6498)</h2></div>
+  <p style="font-size:13px;color:var(--t2);margin-bottom:20px;line-height:1.7"><strong style="color:var(--text)">9 de 14 campanhas estão sendo limitadas pelo orçamento</strong>, o que significa que o Google está encerrando a veiculação antes de esgotar o inventário disponível. Isso indica que o potencial de conversão está sendo desperdiçado diariamente. A análise abaixo avalia se o orçamento faz sentido frente ao CPA de cada campanha.</p>
+
+  <div class="tw">
+    <div class="tl y">⚠ Estrutura atual vs. estrutura recomendada de orçamentos</div>
+    <table>
+      <thead><tr><th>Campanha</th><th class="n">Orç. Atual</th><th class="n">Conv./sem</th><th class="n">CPA</th><th>Limitada?</th><th>Recomendação</th><th class="n">Orç. Sugerido</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>Institucional</strong></td><td class="n">R$60/d</td><td class="n">94,5</td><td class="n" style="color:var(--green)">R$3,76</td><td><span class="bdg ok">Livre</span></td><td>CPA excelente, escalar</td><td class="n" style="color:var(--green)">R$80–100/d</td></tr>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>João Pessoa EAD</strong></td><td class="n">R$180/d</td><td class="n">84,0</td><td class="n" style="color:var(--yellow)">R$17,25</td><td><span class="bdg ok">Livre</span></td><td>Volume alto, CPA aceitável — manter</td><td class="n">R$180/d</td></tr>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>PMax Geral</strong></td><td class="n">R$200/d</td><td class="n">58,1</td><td class="n" style="color:var(--yellow)">R$17,79</td><td><span class="bdg pu">1ª semana</span></td><td>Aguardar 2–3 semanas antes de ajustar</td><td class="n">R$200/d</td></tr>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>Natal EAD</strong></td><td class="n">R$80/d</td><td class="n">50,0</td><td class="n" style="color:var(--green)">R$11,14</td><td><span class="bdg w">Limitada</span></td><td>Melhor CPA entre geos — aumentar</td><td class="n" style="color:var(--green)">R$100–120/d</td></tr>
+        <tr><td><strong>Grad. Presencial JP</strong></td><td class="n">R$40/d</td><td class="n">29,0</td><td class="n" style="color:var(--green)">R$12,07</td><td><span class="bdg w">Limitada</span></td><td>CPA ótimo para presencial — aumentar</td><td class="n" style="color:var(--green)">R$55–60/d</td></tr>
+        <tr><td><strong>Santa Rita EAD</strong></td><td class="n">R$50/d</td><td class="n">17,1</td><td class="n" style="color:var(--yellow)">R$23,53</td><td><span class="bdg w">Limitada</span></td><td>CPA razoável, manter com teto</td><td class="n">R$50/d</td></tr>
+        <tr><td><strong>Guarabira EAD</strong></td><td class="n">R$50/d</td><td class="n">16,9</td><td class="n" style="color:var(--yellow)">R$23,64</td><td><span class="bdg ok">Livre</span></td><td>CPA piorou -106% — congelar e investigar</td><td class="n" style="color:var(--yellow)">R$50/d (hold)</td></tr>
+        <tr><td><strong>Nutrição Top Cidades</strong></td><td class="n">R$40/d</td><td class="n">14,0</td><td class="n" style="color:var(--yellow)">R$26,05</td><td><span class="bdg w">Limitada</span></td><td>CPA subindo — avaliar por mais 1 sem</td><td class="n">R$40/d</td></tr>
+        <tr><td><strong>Camaragibe EAD</strong></td><td class="n">R$50/d</td><td class="n">9,6</td><td class="n" style="color:var(--red)">R$37,54</td><td><span class="bdg w">Limitada</span></td><td>CPA crítico — reduzir orçamento</td><td class="n" style="color:var(--yellow)">R$30/d</td></tr>
+        <tr><td><strong>Geração de Demanda</strong></td><td class="n">R$26/d</td><td class="n">5,8</td><td class="n" style="color:var(--yellow)">R$35,32</td><td><span class="bdg w">Limitada</span></td><td>Awareness — manter orçamento atual</td><td class="n">R$26/d</td></tr>
+        <tr><td><strong>Pedagogia Top Cidades</strong></td><td class="n">R$40/d</td><td class="n">7,0</td><td class="n" style="color:var(--yellow)">R$45,47</td><td><span class="bdg w">Limitada</span></td><td>CPA alto — consolidar em João Pessoa EAD</td><td class="n" style="color:var(--yellow)">R$30/d</td></tr>
+        <tr><td><strong>Currais Novos EAD</strong></td><td class="n">R$30/d</td><td class="n">5,8</td><td class="n" style="color:var(--yellow)">R$44,41</td><td><span class="bdg ok">Livre</span></td><td>Manter — serve mercado EAD local</td><td class="n">R$30/d</td></tr>
+        <tr><td><strong>Biomedicina Top Cidades</strong></td><td class="n">R$40/d</td><td class="n">6,0</td><td class="n" style="color:var(--red)">R$57,49</td><td><span class="bdg w">Limitada</span></td><td>CPA muito alto — reduzir ou pausar</td><td class="n" style="color:var(--red)">R$25/d ou pausar</td></tr>
+        <tr style="background:rgba(239,68,68,0.04)"><td style="color:var(--red)"><strong>Ciências Contábeis</strong></td><td class="n">R$40/d</td><td class="n">0,0</td><td class="n" style="color:var(--red)">R$∞</td><td><span class="bdg w">Limitada</span></td><td>0 conversões — PAUSAR até resolver</td><td class="n" style="color:var(--red)">R$0 (pausar)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tw">
+    <div class="tl b">💡 Redistribuição de orçamento sugerida — sem aumentar total</div>
+    <table>
+      <thead><tr><th>Ação</th><th class="n">Redução</th><th class="n">Ganho</th><th>Destino sugerido</th></tr></thead>
+      <tbody>
+        <tr><td>Pausar Ciências Contábeis (R$40/d → R$0)</td><td class="n" style="color:var(--green)">+R$40/d livre</td><td class="n">—</td><td>Redistribuir para Natal (+R$20) e Institucional (+R$20)</td></tr>
+        <tr><td>Reduzir Biomedicina (R$40/d → R$25/d)</td><td class="n" style="color:var(--green)">+R$15/d livre</td><td class="n">—</td><td>Adicionar ao Natal ou Institucional</td></tr>
+        <tr><td>Reduzir Camaragibe (R$50/d → R$30/d)</td><td class="n" style="color:var(--green)">+R$20/d livre</td><td class="n">—</td><td>Adicionar ao Natal (melhor geo no momento)</td></tr>
+        <tr><td>Reduzir Pedagogia (R$40/d → R$30/d)</td><td class="n" style="color:var(--green)">+R$10/d livre</td><td class="n">—</td><td>Adicionar ao Grad. Presencial (CPA R$12)</td></tr>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>Total liberado → Total realocado</strong></td><td class="n" style="color:var(--green)"><strong>+R$85/d</strong></td><td class="n" style="color:var(--green)"><strong>+~35–40 conv/sem estimadas</strong></td><td>Natal, Institucional, Grad. Presencial</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tw">
+    <div class="tl b">📋 Análise de grupos de anúncios — fragmentação por campanha</div>
+    <table>
+      <thead><tr><th>Campanha</th><th class="n">Adgroups</th><th class="n">Orç./dia</th><th class="n">Conv. totais</th><th>Diagnóstico</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(239,68,68,0.04)"><td><strong>João Pessoa EAD</strong></td><td class="n">~12</td><td class="n">R$180/d</td><td class="n">84</td><td><span class="bdg w">⚠ Fragmentação alta — adgroup Administração com CPA R$99 precisa ser pausado; os outros funcionam. Consolidar em 6–8 adgroups dos melhores cursos.</span></td></tr>
+        <tr><td><strong>Natal EAD</strong></td><td class="n">~8</td><td class="n">R$80/d</td><td class="n">50</td><td><span class="bdg ok">Estética Cosmética e Administração são os maiores volumes. Estrutura razoável, manter.</span></td></tr>
+        <tr><td><strong>Institucional</strong></td><td class="n">1</td><td class="n">R$60/d</td><td class="n">94,5</td><td><span class="bdg g">1 adgroup — estrutura limpa e eficiente. Ideal.</span></td></tr>
+        <tr style="background:rgba(245,158,11,0.04)"><td><strong>Pedagogia</strong></td><td class="n">1</td><td class="n">R$40/d</td><td class="n">7</td><td><span class="bdg w">1 adgroup com CPA R$45 — alto para Pedagogia. Considerar fundir com João Pessoa EAD/adgroup Pedagogia (CPA R$9,67) que converte melhor.</span></td></tr>
+        <tr style="background:rgba(239,68,68,0.04)"><td><strong>Ciências Contábeis</strong></td><td class="n">1</td><td class="n">R$40/d</td><td class="n">0</td><td><span class="bdg b">Pausar campanha inteira enquanto investiga.</span></td></tr>
+        <tr style="background:rgba(239,68,68,0.04)"><td><strong>Biomedicina</strong></td><td class="n">1</td><td class="n">R$40/d</td><td class="n">6</td><td><span class="bdg b">CPA R$57. Biomedicina já aparece em João Pessoa EAD (CPA R$32). Candidata à fusão para reduzir fragmentação.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ═══ EESAP ═══ -->
+<div class="sec">
+  <div class="sh"><span class="dot" style="background:var(--eesap)"></span><h2>EESAP — Guarabira</h2><span class="aid">795-523-6744</span></div>
+  <div class="kpis" style="grid-template-columns:repeat(5,1fr)">
+    <div class="kpi hi"><div class="lb">Gasto</div><div class="vl" style="font-size:18px">R$640</div><div class="dl neu">≈ estável vs R$641</div></div>
+    <div class="kpi"><div class="lb">Conversões</div><div class="vl">44,0</div><div class="dl ug">↑ +17,6%</div></div>
+    <div class="kpi gd"><div class="lb">CPA</div><div class="vl">R$14,56</div><div class="dl dg">↓ -4,1%</div></div>
+    <div class="kpi"><div class="lb">Orç. Diário</div><div class="vl">R$83/d</div><div class="sb">Pós R$50 · Instit. R$13 · Geral R$20</div></div>
+    <div class="kpi bd"><div class="lb">Pós CPA</div><div class="vl">R$62,45</div><div class="dl dg">↓ -19,3% vs R$77</div><div class="sb">Melhora, mas ainda alto</div></div>
+  </div>
+
+  <div class="tw">
+    <div class="tl w">Campanhas EESAP — 29/06 a 06/07</div>
+    <table>
+      <thead><tr><th>Campanha</th><th class="n">Orç./dia</th><th class="n">Gasto</th><th class="Δ">Δ</th><th class="n">Conv.</th><th class="Δ">Δ</th><th class="n">CPA</th><th class="Δ">Δ</th><th>Diagnóstico</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(239,68,68,0.04)">
+          <td><strong>Pós-Graduação</strong></td>
+          <td class="n">R$50/d</td><td class="n">R$374,73</td><td class="Δ dg">↓ -3,2%</td>
+          <td class="n">6,0</td><td class="Δ ug">↑ +20,0%</td>
+          <td class="n" style="color:var(--red)">R$62,45</td><td class="Δ dg">↓ -19,3%</td>
+          <td><span class="bdg b">CPA melhorou mas ainda 4× o benchmark. Usa 58% do orçamento total.</span></td>
+        </tr>
+        <tr style="background:rgba(16,185,129,0.04)">
+          <td><strong>Institucional</strong></td>
+          <td class="n">R$13/d</td><td class="n">R$99,41</td><td class="Δ dg">↓ -3,7%</td>
+          <td class="n">34,0</td><td class="Δ ug">↑ +30,3%</td>
+          <td class="n" style="color:var(--green)">R$2,92</td><td class="Δ dg">↓ -26,2%</td>
+          <td><span class="bdg g">34 conv a R$2,92 — referência do grupo. Budget travado em R$13/d.</span></td>
+        </tr>
+        <tr>
+          <td><strong>Campanha Geral Cursos</strong></td>
+          <td class="n">R$20/d</td><td class="n">R$166,41</td><td class="Δ ug">↑ +21,0%</td>
+          <td class="n">4,0</td><td class="Δ ug">↑ +100,0%</td>
+          <td class="n" style="color:var(--yellow)">R$41,60</td><td class="Δ dg">↓ -39,5%</td>
+          <td><span class="bdg ok">Melhorando. Psicologia adgroup com CPA R$17 positivo.</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tw">
+    <div class="tl b">💰 Análise de orçamento EESAP — distribuição ineficiente detectada</div>
+    <table>
+      <thead><tr><th>Campanha</th><th class="n">Orç. Atual</th><th class="n">% Budget</th><th class="n">Conv.</th><th class="n">Conv. por R$100</th><th>Recomendação</th><th class="n">Orç. Sugerido</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(239,68,68,0.04)"><td><strong>Pós-Graduação</strong></td><td class="n">R$50/d</td><td class="n">60,2%</td><td class="n">6,0</td><td class="n" style="color:var(--red)">1,6 conv</td><td>Reduzir — custo alto, pouco retorno por real</td><td class="n" style="color:var(--yellow)">R$30/d</td></tr>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>Institucional</strong></td><td class="n">R$13/d</td><td class="n">15,6%</td><td class="n">34,0</td><td class="n" style="color:var(--green)">34,2 conv</td><td>Escalar fortemente — retorno 21× maior</td><td class="n" style="color:var(--green)">R$30–40/d</td></tr>
+        <tr><td><strong>Geral Cursos</strong></td><td class="n">R$20/d</td><td class="n">24,1%</td><td class="n">4,0</td><td class="n">2,4 conv</td><td>Manter — melhorando, dar mais tempo</td><td class="n">R$20/d</td></tr>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>Total Recomendado</strong></td><td class="n">R$83/d</td><td class="n">100%</td><td class="n">44,0</td><td class="n">—</td><td><strong>Novo total sem aumento de budget</strong></td><td class="n" style="color:var(--green)"><strong>R$83/d</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tw">
+    <div class="tl w">Adgroups EESAP — estrutura atual</div>
+    <table>
+      <thead><tr><th>Adgroup</th><th>Campanha</th><th class="n">Gasto</th><th class="n">Conv.</th><th class="n">CPA</th><th>Situação</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(16,185,129,0.04)"><td><strong>Grupo 1 (Institucional)</strong></td><td>Institucional</td><td class="n">R$99,41</td><td class="n">34,0</td><td class="n" style="color:var(--green)">R$2,92</td><td><span class="bdg g">Perfeito — 1 adgroup bem focado</span></td></tr>
+        <tr style="background:rgba(239,68,68,0.04)"><td><strong>Grupo 1 - Categoria Pós</strong></td><td>Pós-Graduação</td><td class="n">R$374,73</td><td class="n">6,0</td><td class="n" style="color:var(--red)">R$62,45</td><td><span class="bdg b">1 adgroup, CPA crítico — revisar keywords</span></td></tr>
+        <tr><td><strong>Grupo 2 - Psicologia</strong></td><td>Geral Cursos</td><td class="n">R$34,48</td><td class="n">2,0</td><td class="n" style="color:var(--yellow)">R$17,24</td><td><span class="bdg ok">Funcionando — atenção pois EESAP oferece presencial</span></td></tr>
+        <tr><td><strong>Grupo 1 - Adm</strong></td><td>Geral Cursos</td><td class="n">R$45,36</td><td class="n">1,0</td><td class="n" style="color:var(--yellow)">R$45,36</td><td><span class="bdg w">CPA alto — revisar keywords de Administração</span></td></tr>
+        <tr><td><strong>Grupo 3 - Enfermagem</strong></td><td>Geral Cursos</td><td class="n">R$86,57</td><td class="n">1,0</td><td class="n" style="color:var(--red)">R$86,57</td><td><span class="bdg b">CPA crítico — "graduação enfermagem" R$37 sem conv</span></td></tr>
+        <tr><td><strong>Grad. Pres. - Geral</strong></td><td>Geral Cursos</td><td class="n">R$0</td><td class="n">0</td><td class="n">—</td><td><span class="bdg w">Sem veiculação — revisar configuração</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ins">
+    <div class="ic"><div class="tp neg">✗ Inversão de orçamento crítica</div><p>A campanha Pós consome <strong>60% do budget</strong> mas entrega apenas 14% das conversões. A Institucional usa 16% do budget e entrega 77% das conversões. Cada R$100 na Institucional gera 34,2 conversões vs 1,6 na Pós. A redistribuição proposta (reduzir Pós de R$50→R$30, aumentar Institucional R$13→R$30) pode aumentar as conversões totais da conta sem adicionar verba.</p></div>
+    <div class="ic"><div class="tp pos">✓ Pós melhora gradualmente</div><p>CPA da Pós caiu de R$150 (semana de 09–15/06) → R$95 (02–08/06) → R$62 agora. A trajetória de melhora é consistente — pode estar chegando em um patamar aceitável em mais 2–3 semanas. Reduzir orçamento, não pausar.</p></div>
+    <div class="ic"><div class="tp tip">💡 Enfermagem — oportunidade ignorada</div><p>Adgroup de Enfermagem gasta R$87 com CPA de R$86. Mas a EESAP tem Enfermagem presencial e é um dos cursos de maior ticket (média R$632). A LP e os anúncios precisam destacar o presencial em Guarabira — um público diferente do EAD genérico que provavelmente está sendo captado agora.</p></div>
+    <div class="ic"><div class="tp tip">💡 Psicologia presencial merece campanha própria</div><p>Adgroup Psicologia (R$17,24 CPA, 2 conv) confirma que o interesse existe. Como a EESAP oferece Psicologia presencial (único curso presencial de psi na região), criar um adgroup específico para "psicologia presencial guarabira" e "curso psicologia guarabira" com LP dedicada pode melhorar muito o CPA.</p></div>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ═══ FTM-CN ═══ -->
+<div class="sec">
+  <div class="sh"><span class="dot" style="background:var(--cn)"></span><h2>FTM-CN — Currais Novos</h2><span class="aid">469-410-1444</span></div>
+  <div class="kpis" style="grid-template-columns:repeat(4,1fr)">
+    <div class="kpi wn"><div class="lb">Gasto</div><div class="vl">R$30,49</div><div class="dl db">↓ -78,9% vs R$144</div></div>
+    <div class="kpi bd"><div class="lb">Conversões</div><div class="vl">0</div><div class="sb">Volume de pesquisas limitado</div></div>
+    <div class="kpi"><div class="lb">Orç./dia</div><div class="vl">R$30</div><div class="sb">1 campanha ativa</div></div>
+    <div class="kpi"><div class="lb">Status</div><div class="vl" style="font-size:13px">Search ativa</div><div class="sb">PMax desligada</div></div>
+  </div>
+
+  <div class="tw">
+    <div class="tl w">FTM-CN — Palavras-chave ativas e diagnóstico</div>
+    <table>
+      <thead><tr><th>Palavra-chave</th><th>Corresp.</th><th class="n">Cliques</th><th class="n">Conv.</th><th>Diagnóstico</th></tr></thead>
+      <tbody>
+        <tr><td><strong>"faculdade currais"</strong></td><td>Frase</td><td class="n">5</td><td class="n">0</td><td><span class="bdg ok">Geo correta — pouco volume, natural para a região</span></td></tr>
+        <tr><td><strong>cursos graduação</strong></td><td>Ampla</td><td class="n">5</td><td class="n">0</td><td><span class="bdg w">Genérico demais — vai capturar qualquer busca de graduação</span></td></tr>
+        <tr><td><strong>tres marias</strong></td><td>Ampla</td><td class="n">5</td><td class="n">0</td><td><span class="bdg ok">Brand — útil para presença de marca local</span></td></tr>
+        <tr><td><strong>"estudar direito"</strong></td><td>Frase</td><td class="n">0</td><td class="n">0</td><td><span class="bdg w">Sem geo — pode atrair de qualquer lugar</span></td></tr>
+        <tr><td><strong>"faculdade de enfermagem"</strong></td><td>Frase</td><td class="n">0</td><td class="n">0</td><td><span class="bdg ok">Relevante para curso presencial — manter</span></td></tr>
+        <tr><td><strong>faculdades em natal rn</strong></td><td>Ampla</td><td class="n">0</td><td class="n">0</td><td><span class="bdg b">Natal ≠ Currais Novos — negativar cidade</span></td></tr>
+        <tr><td><strong>graduação semipresencial</strong></td><td>Ampla</td><td class="n">0</td><td class="n">0</td><td><span class="bdg w">Ambíguo — FTM-CN é presencial, não semipresencial</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="notice warn">
+    <strong>⚠ Status da FTM-CN:</strong> O sistema detecta "volume de pesquisas limitado" — isso é esperado para Currais Novos, cidade de ~40k habitantes no interior do RN. Com orçamento de R$30/dia e apenas 15 cliques no período, a campanha está em fase de coleta de dados. A ausência de conversões não é sinal de falha — é volume insuficiente. Recomendação: aguardar pelo menos 30 dias de dados antes de ajustar estrutura de adgroups.
+  </div>
+
+  <div class="ins">
+    <div class="ic"><div class="tp tip">💡 Adicionar keywords geolocalizadas urgentemente</div><p>A campanha ainda carece de termos com intenção + geo: <strong>"faculdade currais novos rn"</strong>, <strong>"faculdade direito currais novos"</strong>, <strong>"faculdade enfermagem seridó"</strong>, <strong>"graduação presencial caicó"</strong>, <strong>"faculdade psicologia currais novos"</strong>. Esses termos têm volume menor, mas intenção de matrícula local muito mais clara.</p></div>
+    <div class="ic"><div class="tp tip">💡 Cobrir a região completa do Seridó</div><p>Currais Novos está no Seridó junto com Caicó (~70k hab), Parelhas, Acari e outras cidades. Adicionar termos geográficos das cidades vizinhas pode ampliar o alcance: <strong>"faculdade caicó rn"</strong>, <strong>"faculdade no seridó"</strong>, <strong>"curso direito caicó"</strong>. A FTM-CN pode atender alunos de toda a mesorregião.</p></div>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ═══ PLANO DE AÇÃO ═══ -->
+<div class="sec">
+  <div class="sh"><h2>📋 Plano de Ação — 5 Prioridades</h2></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>#</th><th>Ação</th><th>Conta</th><th>Impacto esperado</th><th>Urgência</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(239,68,68,0.04)">
+          <td><strong>1</strong></td>
+          <td><strong>Pausar campanha Ciências Contábeis FTM</strong> e redistribuir os R$40/dia para Natal EAD (+R$20/d) e Institucional (+R$20/d). Ciências Contábeis acumulou R$323 com zero conversões. Investigar a causa (LP, anúncios, keywords) antes de reativar.</td>
+          <td>FTM</td>
+          <td><span class="bdg b">Elimina R$280/sem de desperdício</span></td>
+          <td><span class="bdg b">Hoje</span></td>
+        </tr>
+        <tr style="background:rgba(16,185,129,0.04)">
+          <td><strong>2</strong></td>
+          <td><strong>Redistribuir orçamento EESAP:</strong> reduzir Pós-Graduação de R$50/d para R$30/d, aumentar Institucional de R$13/d para R$30/d. Sem alterar o total (R$83/d). A Institucional gera 34,2 conversões por R$100 vs 1,6 da Pós. Estimativa: +15–20 conversões/semana sem gasto adicional.</td>
+          <td>EESAP</td>
+          <td><span class="bdg g">+15–20 conv/sem estimadas</span></td>
+          <td><span class="bdg b">Hoje</span></td>
+        </tr>
+        <tr>
+          <td><strong>3</strong></td>
+          <td><strong>Reduzir Biomedicina (R$40→R$25/d) e Camaragibe (R$50→R$30/d) FTM</strong> e realocar R$35/dia para Natal EAD (melhor CPA geo, atualmente limitada). Biomedicina está a CPA R$57 e Camaragibe a R$37, ambas em tendência de piora. Natal com R$100-120/d pode gerar 65-70 conversões/semana vs 50 atuais.</td>
+          <td>FTM</td>
+          <td><span class="bdg w">+15 conv/sem · -R$15/sem desperdício</span></td>
+          <td><span class="bdg w">Esta semana</span></td>
+        </tr>
+        <tr>
+          <td><strong>4</strong></td>
+          <td><strong>Adicionar keywords geolocalizadas na FTM-CN:</strong> "faculdade currais novos rn", "faculdade direito currais novos", "faculdade enfermagem seridó", "graduação presencial caicó", "faculdade caicó rn". Negativar "faculdades em natal rn" e "graduação semipresencial". A campanha tem potencial mas keywords genéricas não capturam intenção local.</td>
+          <td>FTM-CN</td>
+          <td><span class="bdg ok">Qualidade do tráfego</span></td>
+          <td><span class="bdg w">Esta semana</span></td>
+        </tr>
+        <tr>
+          <td><strong>5</strong></td>
+          <td><strong>Criar adgroup dedicado para Psicologia Presencial EESAP</strong> com keywords "psicologia presencial guarabira", "curso psicologia guarabira", "faculdade de psicologia guarabira" e LP específica destacando o caráter presencial do curso. O adgroup atual de Psicologia (CPA R$17) valida o interesse; uma LP dedicada ao presencial deve melhorar muito a taxa de conversão.</td>
+          <td>EESAP</td>
+          <td><span class="bdg ok">Novo volume qualificado</span></td>
+          <td><span class="bdg ok">Esta semana</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</div>
+<footer>
+  Relatório Google Ads · Grupo Educacional Três Marias · Gestor: Renato<br/>
+  Período: 29/06/2026 – 06/07/2026 · Comparativo: 21/06 – 28/06/2026 (embutido no export)<br/>
+  Fonte: Exportação direta Google Ads · Todas as campanhas com veiculação no período
+</footer>
+</body>
+</html>
